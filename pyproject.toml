@@ -1,0 +1,31 @@
+[project]
+name = "toy-nrc"
+version = "0.1.0"
+description = "Educational Neural Radiance Caching (NRC) sandbox focused on deep learning and image processing on Apple Silicon."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "torch>=2.3",
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.uv]
+# Keeps `uv sync` working before `src/toy_nrc/__init__.py` exists.
+# Once you create the package, you can add a build-system (e.g. hatchling) and remove this line.
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
