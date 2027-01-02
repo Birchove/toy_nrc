@@ -4,6 +4,8 @@
 - **Strict Read-Only Mode**: After initial project setup (Step 1), **DO NOT create, modify, or delete any files** unless the user explicitly asks you to edit them. The user wants to implement everything themselves.
 - **How to Help**: Provide explanations, architectural guidance, debugging tips, paper pointers, and code snippets **directly in the chat response**.
 - **Scope**: Focus on deep learning, neural representations, Monte Carlo integration, and image/signal processing. Do **not** assume CUDA, Tensor Cores, OptiX, or `tiny-cuda-nn`.
+- **Modern & Industry-Aligned Practices**: Prefer modern Python (3.12+) / PyTorch syntax, idioms, and engineering patterns aligned with real-world industry usage rather than legacy workarounds.
+- **Comment Punctuation**: Write code comments in Chinese (technical terms may stay in English), using half-width ASCII punctuation with a space only after the punctuation (e.g., `说明, 细节: 示例.`).
 
 ## 2. Environment & Platform
 - Platform: macOS on Apple Silicon (`arm64`).
